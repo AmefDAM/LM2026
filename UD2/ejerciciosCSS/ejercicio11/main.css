@@ -1,0 +1,57 @@
+@font-face {
+    font-family: Garamond;
+    src: url(font/EB_Garamond/EBGaramond-Italic-VariableFont_wght.ttf);
+}
+
+body {
+    color:blue;
+    font-size: 12pt;
+    font-family: Arial;
+    line-height: 200%;
+}
+p {
+    width: 400px;
+    text-align: justify;
+    word-spacing: 4px;
+    text-indent: 20px;
+}
+h1 {
+    color: red;
+    font-size: 150%;
+    font-family: Verdana;
+    font-weight: 800;
+}
+h2 {
+    color: green;
+    font-size: 125%;
+    font-family: Garamond;
+    font-style: italic;
+}
+strong {
+    font-weight: normal;
+    text-transform: uppercase;
+}
+em {
+    font-style: normal;
+    text-decoration: underline;
+}
+a:link {
+    color: maroon;
+}
+
+a:visited {
+    color: fuchsia;
+}
+
+a:hover {
+    color: lime;
+}
+
+a:active {
+    color: yellow;
+}
+
+.eliminado {
+    text-decoration: line-through;
+    color: purple;
+}
