@@ -1,0 +1,27 @@
+@font-face {
+    font-family: fira;
+    src: url(FiraSansOT-Light.otf);
+}
+
+body {
+    font-family: fira;
+}
+
+p:first-of-type {
+    color: green;
+    text-shadow: 3px 2px;
+}
+p:nth-of-type(2) {
+    text-shadow: 3px 2px, -3px -2px 5px red;
+}
+p:nth-of-type(3) {
+    text-shadow: -2px -4px 4px red, 2px 4px 4px blue;
+}
+p:nth-of-type(4) {
+    color: lightgrey;
+    text-shadow:
+        1px 1px black,
+        -1px -1px black,
+        -1px 1px black,
+        1px -1px black;
+}

@@ -1,0 +1,40 @@
+h1 {
+    border-style: solid;
+    border-width: medium;
+    border-color: black;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+p.dobroj {
+    border-top: double 20px red;
+    border-left: double 20px red;
+}
+p.verdashu {
+    border-top: dashed medium blue;
+    border-right: dashed 6px green;
+    border-bottom: dashed 12px blue;
+    border-left: solid 24px green;
+}
+p.quadmar {
+    border-top: double 24px rgb(240, 211, 47);
+    border-right: double 6px rgb(240, 211, 47);
+    border-bottom: double 24px rgb(240, 211, 47);
+    border-left: double 6px rgb(240, 211, 47);
+}
+p.verdaz {
+    border-top: solid 15px  lime;
+    border-bottom: solid 15px blue;
+}
+p.rojnegran {
+    border-top: dashed 24px red;
+    border-right: solid 24px black;
+    border-bottom: dotted 24px black;
+    border-left: solid 24px black;
+}
+p.rojnegito {
+    border-top: dotted 5px black;
+    border-right: solid 24px black;
+    border-bottom: dashed 12px black;
+    border-left: double 24px red;
+}
