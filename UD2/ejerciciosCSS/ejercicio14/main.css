@@ -1,0 +1,53 @@
+body {
+    font-family: Arial;
+}
+
+div.importante {
+    border: 3px solid rgb(255, 0, 119);
+    border-radius: 10px;
+    padding-left: 50px;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-bottom: 30px;
+    background-color: blanchedalmond;
+}
+div.importante h3 {
+    text-align: center;
+    font-weight: 800;
+    color: rgb(255, 0, 119);
+}
+
+div.enlaces {
+    border: 3px solid rgb(120, 143, 150);
+    border-radius: 10px;
+    padding-left: 50px;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-bottom: 30px;
+    background-color: blanchedalmond;
+}
+div.enlaces h3 {
+    text-align: center;
+    font-weight: 800;
+    color: rgb(120, 143, 150);
+}
+em {
+    color: blueviolet;
+    font-style: normal;
+    font-weight: 800;
+}
+div.recuerda {
+    border: 3px solid rgb(35, 195, 243);
+    border-radius: 10px;
+    padding-left: 20px;
+    padding-right: 50px;
+    margin-left: 5%;
+    margin-right: 5%;
+    background-color: blanchedalmond;
+    text-align: justify;
+}
+div.recuerda h3 {
+    text-align: center;
+    font-weight: 800;
+    color: rgb(35, 195, 243);
+}
